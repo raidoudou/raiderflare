@@ -51,12 +51,37 @@ Edge, installed in one tap from its **Store**.
 
 Landscape or portrait, with or without animations and the radar background (both can be turned off in the settings).
 
+## Add-on: FlareSync
+
+**FlareSync** is a RaiderFlare add-on that shows your [ArcTracker](https://arctracker.io) account on the Xeneon, in a
+third tab next to Raid and Map conditions:
+
+- **Needed items**: what your open quests, workshop upgrades and projects still need, soonest first, with what you have
+- **Sell or recycle**: a keep / sell / recycle verdict for every item in your stash, with the reason to keep it
+- **Quests** in progress, your **workshop** levels and **projects**
+- Your last **raids**: map, outcome, time, profit and loot, with a pop-up in the Edge Island after each match
+
+FlareSync reads ArcTracker's official API with **your own keys**, which stay on your PC (they never reach the Xeneon):
+
+1. On arctracker.io, open the **Developer Dashboard** and register an app (any name, e.g. "My FlareSync"). Copy its
+   app key (`arc_k1_…`).
+2. In **Settings → Developer access**, create a personal key (`arc_u1_…`) with the read scopes `profile`, `stash`,
+   `loadout`, `quests`, `hideout`, `projects` and `rounds`.
+3. In the FlareSync tab, tap **Enter my keys**: `keys.json` opens in Notepad on the PC. Paste both keys and save.
+
+Your data is as fresh as ArcTracker's own sync (the tab shows when ArcTracker last synced). FlareSync refreshes every
+10 minutes and after each match, well under ArcTracker's rate limit.
+
+> FlareSync is unofficial, **not affiliated with ArcTracker or Embark Studios**. Data: ArcTracker.
+
 ## Install
 
 1. Install **[Raidtech Edge Hub](https://github.com/raidoudou/raidtech-edge/releases/latest)** 0.12.4 or newer on your
    PC (Windows 10 or 11, no iCUE needed).
 2. On the Xeneon, open the **Store**, pick **RaiderFlare**, tap **Install**.
 3. Start ARC Raiders: the raid page fills in by itself. Map conditions work even when the game is closed.
+4. Optional: on RaiderFlare's Store sheet, under **Add-ons**, install **FlareSync** (needs Raidtech Edge Hub 0.14.0
+   and RaiderFlare 1.7.0 or newer).
 
 Updates come through the Store.
 

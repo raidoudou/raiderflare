@@ -2,6 +2,13 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## 1.7.0 (2026-12-06)
+
+- Add-ons: RaiderFlare shows the tabs of its add-ons next to Raid and Map conditions, and their pop-ups in the Edge
+  Island. Needs Raidtech Edge Hub 0.14.0.
+- First add-on in the Store: **FlareSync 1.0.0**, your ArcTracker account on the Xeneon (needed items, keep / sell /
+  recycle, quests, workshop, projects, last raids). See the README for the two-key setup.
+
 ## 1.6.2 (2026-12-05)
 
 - A one-color logo for the dock and the home screen (the flare, its trail and its glow); the Edges app and the Store keep the color logo.
