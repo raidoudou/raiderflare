@@ -1,0 +1,59 @@
+# Changelog
+
+RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
+
+## 1.6.1 (2026-12-05)
+
+- A lighter night-blue icon that stands out on the Store's dark cards.
+
+## 1.6.0 (2026-12-05)
+
+- Renamed **RaiderFlare**, an unofficial Edge for ARC Raiders not affiliated with Embark Studios, with its own logo and a night-blue frame.
+
+## 1.5.7 (2026-12-05)
+
+- Radar background behind every page: one arc at a time in one of the game's four colors, from a random direction, with a switch in the settings (on by default).
+
+## 1.5.6 (2026-12-05)
+
+- Animations everywhere (pages, map labels, destination card, hour cards, raid panels and slots, stars, banner), with a switch in the settings to turn them off.
+
+## 1.5.5 (2026-12-05)
+
+- Settings with the game's switches, laid out across the width in landscape, larger.
+
+## 1.5.4 (2026-12-05)
+
+- The picked map turns yellow (a star when a favorite is on there); larger text, tabs and buttons; card buttons side by side.
+
+## 1.5.3 (2026-12-05)
+
+- In landscape the destination card takes the width, the next conditions in two columns, all in view.
+
+## 1.5.2 (2026-12-05)
+
+- Bottom buttons as white pills with icons; a star to favorite a condition on both views; a favorite in progress shines on the map labels.
+
+## 1.5.1 (2026-12-05)
+
+- "Not in a raid" as a large banner after the game's PLAY button.
+
+## 1.5.0 (2026-12-05)
+
+- Map conditions after the game's destination screen (maps on a relief, countdown rings, destination card), list view by hour with the same cards.
+
+## 1.4.0 – 1.4.3 (2026-12-05)
+
+- Redrawn after the game's menus and HUD: shield in four segments with damage trails, stamina from both ends, emote wheel, Raider and Quick use as the game's menu windows.
+
+## 1.3.0 (2026-12-05)
+
+- The Edge comes to the front when a match starts; choose the raid keys; low ammo alert; photo camera controls.
+
+## 1.2.0 – 1.2.2 (2026-12-05)
+
+- Raid mode from the game (vitals, ammo, keys, emotes, island); map conditions from Embark, MetaForge as a backup; tap a voice key to keep it open, hold to talk.
+
+## 1.0.0 – 1.1.0 (2026-12-05)
+
+- Map conditions by region, favorites and a reminder island.
