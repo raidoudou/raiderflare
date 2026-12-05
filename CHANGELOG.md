@@ -2,6 +2,10 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## 1.6.2 (2026-12-05)
+
+- A one-color logo for the dock and the home screen (the flare, its trail and its glow); the Edges app and the Store keep the color logo.
+
 ## 1.6.1 (2026-12-05)
 
 - A lighter night-blue icon that stands out on the Store's dark cards.
