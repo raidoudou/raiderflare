@@ -14,6 +14,12 @@ Edge, installed in one tap from its **Store**.
 > RaiderFlare is an unofficial fan-made companion, **not affiliated with, endorsed or sponsored by Embark Studios**.
 > ARC Raiders and its names, icons and map conditions belong to Embark Studios.
 
+<p align="center">
+  <img src="assets/raiderflare-demo.gif" alt="RaiderFlare on the Xeneon Edge: shots, damage on the shield and health, the flashlight, a reload, an emote, the map conditions, then the island on the home screen" width="100%">
+</p>
+
+<p align="center"><sub>Demo with a simulated raid. <a href="assets/raiderflare-demo.mp4">Full-size video (2560 × 720)</a></sub></p>
+
 ## In a raid
 
 <p align="center">

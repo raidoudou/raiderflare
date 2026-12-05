@@ -1,86 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="RaiderFlare: an unofficial ARC Raiders companion for the CORSAIR XENEON EDGE">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="RaiderFlare: an unofficial ARC Raiders companion for the CORSAIR XENEON EDGE">
   <defs>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffd25a"/>
-      <stop offset="1" stop-color="#ff5a1f"/>
-    </linearGradient>
-    <radialGradient id="flare" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ff5a1f" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="night" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#2a3d73" stop-opacity=".6"/>
-      <stop offset="1" stop-color="#2a3d73" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
     <style>text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }</style>
+    <!-- icons on a 24 grid, one stroke width -->
+    <g id="i-light" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v4l-2 3v11H9V10L7 7z"/><path d="M7 7h10M12 13v3"/></g>
+    <g id="i-map" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></g>
+    <g id="i-bag" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V6"/><rect x="5" y="6" width="14" height="15" rx="4"/><path d="M9 15h6"/></g>
+    <g id="i-party" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 19c.5-3.3 2.6-5 5.5-5s5 1.7 5.5 5M13.5 14.4c.8-.3 1.6-.4 2.5-.4 2.9 0 5 1.7 5.5 5"/></g>
   </defs>
 
-  <g clip-path="url(#card)">
-    <rect width="1200" height="320" fill="#0b1020"/>
-    <ellipse cx="860" cy="160" rx="460" ry="260" fill="url(#night)"/>
-    <ellipse cx="1110" cy="40" rx="220" ry="150" fill="url(#flare)"/>
-    <!-- radar -->
-    <g fill="none" stroke="#dfe5f2" stroke-opacity=".06" stroke-width="2">
-      <circle cx="860" cy="170" r="90"/><circle cx="860" cy="170" r="170"/><circle cx="860" cy="170" r="250"/><circle cx="860" cy="170" r="330"/>
-      <path d="M860 -160V500M530 170H1190"/>
-    </g>
-    <g fill="#dfe5f2"><circle cx="620" cy="40" r="1.6"/><circle cx="700" cy="290" r="1.2" fill-opacity=".6"/><circle cx="1010" cy="280" r="1.4" fill-opacity=".7"/><circle cx="1160" cy="200" r="1.3"/><circle cx="760" cy="24" r="1.1" fill-opacity=".6"/></g>
-    <!-- flare trail -->
-    <path d="M600 330C700 230 880 120 1090 54" fill="none" stroke="#ffd25a" stroke-opacity=".7" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 16"/>
-    <circle cx="1104" cy="48" r="26" fill="#ff5a1f" fill-opacity=".35"/>
-    <circle cx="1104" cy="48" r="11" fill="#ffd25a"/>
-    <circle cx="1104" cy="48" r="5" fill="#fff"/>
-  </g>
+  <rect width="1200" height="320" rx="24" fill="#0b1020"/>
   <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#1e2a4a"/>
 
-  <!-- logo -->
-  <svg x="64" y="60" width="68" height="68" viewBox="0 0 120 120"><defs><linearGradient id="b" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#1f2c52"/><stop offset="1" stop-color="#0b1020"/></linearGradient></defs><rect width="120" height="120" rx="26" fill="url(#b)" stroke="#2c3b66" stroke-width="2"/><g fill="#dfe5f2"><circle cx="24" cy="26" r="1.6"/><circle cx="40" cy="16" r="1.2" fill-opacity=".7"/><circle cx="104" cy="74" r="1.4" fill-opacity=".7"/><circle cx="34" cy="48" r="1.1" fill-opacity=".5"/><circle cx="108" cy="18" r="1.3"/></g><ellipse cx="76" cy="99" rx="30" ry="5" fill="#ff5a1f" fill-opacity=".3"/><path d="M22 96C28 72 44 52 70 42" fill="none" stroke="#ffd25a" stroke-opacity=".85" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 9"/><circle cx="76" cy="40" r="30" fill="#ff5a1f" fill-opacity=".2"/><circle cx="76" cy="40" r="18" fill="#ff5a1f" fill-opacity=".34"/><circle cx="76" cy="40" r="8" fill="#ffd25a"/><circle cx="76" cy="40" r="4" fill="#fff"/></svg>
-  <text x="148" y="112" font-size="50" font-weight="800" fill="#ffffff" letter-spacing="-0.5">RaiderFlare</text>
-  <text x="64" y="172" font-size="22" font-weight="600" fill="#e6eaf5">An ARC Raiders companion for your</text>
-  <text x="64" y="202" font-size="22" font-weight="600" fill="url(#accent)">CORSAIR XENEON EDGE</text>
-  <g font-size="14" font-weight="600">
-    <rect x="64" y="236" width="100" height="30" rx="15" fill="#121a33" stroke="#2c3b66"/>
-    <text x="114" y="256" text-anchor="middle" fill="#cdd6ea">Unofficial</text>
-    <rect x="174" y="236" width="70" height="30" rx="15" fill="#121a33" stroke="#2c3b66"/>
-    <text x="209" y="256" text-anchor="middle" fill="#cdd6ea">Free</text>
-    <rect x="254" y="236" width="118" height="30" rx="15" fill="#121a33" stroke="#2c3b66"/>
-    <text x="313" y="256" text-anchor="middle" fill="#cdd6ea">Open source</text>
-  </g>
+  <!-- left column: 64 from the edge, from y 66 (top of the Edge) to y 254 (bottom of the Edge) -->
+  <svg x="64" y="66" width="68" height="68" viewBox="0 0 120 120"><defs><linearGradient id="b" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#1f2c52"/><stop offset="1" stop-color="#0b1020"/></linearGradient></defs><rect width="120" height="120" rx="26" fill="url(#b)" stroke="#2c3b66" stroke-width="2"/><g fill="#dfe5f2"><circle cx="24" cy="26" r="1.6"/><circle cx="40" cy="16" r="1.2" fill-opacity=".7"/><circle cx="104" cy="74" r="1.4" fill-opacity=".7"/><circle cx="34" cy="48" r="1.1" fill-opacity=".5"/><circle cx="108" cy="18" r="1.3"/></g><ellipse cx="76" cy="99" rx="30" ry="5" fill="#ff5a1f" fill-opacity=".3"/><path d="M22 96C28 72 44 52 70 42" fill="none" stroke="#ffd25a" stroke-opacity=".85" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 9"/><circle cx="76" cy="40" r="30" fill="#ff5a1f" fill-opacity=".2"/><circle cx="76" cy="40" r="18" fill="#ff5a1f" fill-opacity=".34"/><circle cx="76" cy="40" r="8" fill="#ffd25a"/><circle cx="76" cy="40" r="4" fill="#fff"/></svg>
+  <text x="150" y="118" font-size="50" font-weight="800" fill="#ffffff" letter-spacing="-0.5">RaiderFlare</text>
+  <text x="64" y="180" font-size="22" font-weight="600" fill="#e6eaf5">An ARC Raiders companion for your</text>
+  <text x="64" y="210" font-size="22" font-weight="600" fill="#ffc533">CORSAIR XENEON EDGE</text>
+  <text x="64" y="254" font-size="15" fill="#8a93ad">Unofficial companion, free and open source.</text>
 
-  <!-- the Edge: raid page -->
-  <svg x="560" y="78" width="580" height="172" viewBox="0 0 580 172">
-    <rect x="1" y="1" width="578" height="170" rx="18" fill="#070a14" stroke="#2c3b66" stroke-width="2"/>
-    <rect x="12" y="12" width="556" height="148" rx="8" fill="#0e1428"/>
-    <!-- bars -->
-    <rect x="22" y="22" width="170" height="128" rx="8" fill="#141c36"/>
-    <g font-size="9" font-weight="800" fill="#e6eaf5" letter-spacing=".5">
-      <text x="32" y="40">SHIELD</text><text x="32" y="72">HEALTH</text><text x="32" y="104">STAMINA</text><text x="32" y="134">CARRY</text>
+  <!-- the Edge: the raid page, 64 from the right edge, y 66 to 254 -->
+  <svg x="556" y="66" width="580" height="188" viewBox="0 0 580 188">
+    <rect x="1" y="1" width="578" height="186" rx="18" fill="#070a14" stroke="#26325a" stroke-width="2"/>
+    <rect x="12" y="12" width="556" height="164" rx="8" fill="#0e1428"/>
+
+    <!-- tabs and link -->
+    <rect x="22" y="21" width="58" height="22" rx="11" fill="none" stroke="#e6eaf5" stroke-width="1.5"/>
+    <circle cx="33" cy="32" r="3" fill="#d9464b"/>
+    <text x="40" y="36" font-size="10.5" font-weight="800" fill="#ffffff">RAID</text>
+    <text x="90" y="36" font-size="10.5" font-weight="700" fill="#8a93ad">MAP CONDITIONS</text>
+    <circle cx="432" cy="32" r="3" fill="#2fd07a"/>
+    <text x="556" y="35.5" font-size="8.5" font-weight="700" fill="#cdd6ea" text-anchor="end">CONNECTED TO THE GAME</text>
+
+    <!-- stats: 168 wide, 4 rows on a 28 rhythm -->
+    <rect x="22" y="52" width="168" height="114" rx="8" fill="#141c36"/>
+    <g font-size="8.5" font-weight="800" fill="#e6eaf5">
+      <text x="32" y="67">SHIELD</text><text x="180" y="67" text-anchor="end">45</text>
+      <text x="32" y="95">HEALTH</text><text x="180" y="95" text-anchor="end">72</text>
+      <text x="32" y="123">STAMINA</text><text x="180" y="123" text-anchor="end">55</text>
+      <text x="32" y="151">CARRY LOAD</text><text x="180" y="151" text-anchor="end">44%</text>
     </g>
-    <rect x="32" y="46" width="150" height="10" fill="#1c2645"/>
-    <rect x="32" y="46" width="36" height="10" fill="#2aa6d6"/><rect x="70" y="46" width="36" height="10" fill="#2aa6d6"/><rect x="108" y="46" width="14" height="10" fill="#2aa6d6"/>
-    <rect x="32" y="78" width="150" height="10" fill="#1c2645"/><rect x="32" y="78" width="108" height="10" fill="#f2f4fa"/>
-    <rect x="32" y="110" width="150" height="8" fill="#1c2645"/><rect x="62" y="110" width="80" height="8" fill="#f2f4fa"/>
-    <rect x="32" y="139" width="150" height="5" fill="#1c2645"/><rect x="32" y="139" width="66" height="5" fill="#8b95ad"/>
+    <rect x="32" y="72" width="148" height="9" fill="#1c2645"/>
+    <g fill="#2aa6d6"><rect x="32" y="72" width="35.5" height="9"/><rect x="69.5" y="72" width="35.5" height="9"/><rect x="107" y="72" width="12" height="9"/></g>
+    <rect x="32" y="100" width="148" height="9" fill="#1c2645"/><rect x="32" y="100" width="106.5" height="9" fill="#f2f4fa"/>
+    <rect x="32" y="128" width="148" height="7" fill="#1c2645"/><rect x="62" y="128" width="81" height="7" fill="#f2f4fa"/>
+    <rect x="32" y="156" width="148" height="5" fill="#1c2645"/><rect x="32" y="156" width="65" height="5" fill="#8b95ad"/>
+
     <!-- ammo -->
-    <rect x="200" y="22" width="92" height="128" rx="6" fill="#f3efe4"/>
-    <rect x="208" y="30" width="34" height="11" fill="#0b1020"/>
-    <text x="225" y="38.5" font-size="7" font-weight="800" fill="#fff" text-anchor="middle">AMMO</text>
-    <text x="246" y="104" font-size="40" font-weight="900" fill="#0b1020" text-anchor="middle" font-family="Consolas, monospace">030</text>
-    <!-- quick keys -->
+    <rect x="198" y="52" width="84" height="114" rx="6" fill="#f3efe4"/>
+    <rect x="206" y="60" width="32" height="11" fill="#0b1020"/>
+    <text x="222" y="68.5" font-size="7" font-weight="800" fill="#fff" text-anchor="middle">AMMO</text>
+    <text x="240" y="125" font-size="34" font-weight="900" fill="#0b1020" text-anchor="middle" font-family="Consolas, Menlo, monospace">030</text>
+    <text x="206" y="158" font-size="10" font-weight="700" fill="#3a4466" font-family="Consolas, Menlo, monospace">210</text>
+    <text x="228" y="158" font-size="7" font-weight="700" fill="#6b7391">IN RESERVE</text>
+
+    <!-- quick use: 2 × 2 keys -->
     <g fill="#141c36" stroke="#26325a">
-      <rect x="300" y="22" width="56" height="60" rx="5"/><rect x="362" y="22" width="56" height="60" rx="5"/>
-      <rect x="300" y="88" width="56" height="62" rx="5"/><rect x="362" y="88" width="56" height="62" rx="5"/>
+      <rect x="290.5" y="52.5" width="72" height="52" rx="5"/><rect x="370.5" y="52.5" width="72" height="52" rx="5"/>
+      <rect x="290.5" y="113.5" width="72" height="52" rx="5"/><rect x="370.5" y="113.5" width="72" height="52" rx="5"/>
     </g>
-    <rect x="300" y="22" width="56" height="60" rx="5" fill="none" stroke="#ffd25a" stroke-width="1.5"/>
-    <path d="M322 38h12l-2 6v14h-8V44z" fill="none" stroke="#ffd25a" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M376 40l8-3 8 3 8-3v20l-8 3-8-3-8 3z" fill="none" stroke="#dfe5f2" stroke-width="2" stroke-linejoin="round"/>
-    <circle cx="328" cy="116" r="9" fill="none" stroke="#dfe5f2" stroke-width="2"/><circle cx="328" cy="116" r="2.5" fill="#dfe5f2"/>
-    <path d="M382 112h6l7-6v20l-7-6h-6z" fill="none" stroke="#dfe5f2" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="290.5" y="52.5" width="72" height="52" rx="5" fill="none" stroke="#ffc533" stroke-width="1.5"/>
+    <use href="#i-light" xlink:href="#i-light" transform="translate(318.5 60) scale(.667)" color="#ffc533"/>
+    <use href="#i-map" xlink:href="#i-map" transform="translate(398.5 60) scale(.667)" color="#dfe5f2"/>
+    <use href="#i-bag" xlink:href="#i-bag" transform="translate(318.5 121) scale(.667)" color="#dfe5f2"/>
+    <use href="#i-party" xlink:href="#i-party" transform="translate(398.5 121) scale(.667)" color="#dfe5f2"/>
+    <g font-size="7.5" font-weight="800" fill="#e6eaf5" text-anchor="middle">
+      <text x="326.5" y="91">FLASHLIGHT</text><text x="406.5" y="91">MAP</text>
+      <text x="326.5" y="152">INVENTORY</text><text x="406.5" y="152">PARTY</text>
+    </g>
+    <g font-size="6.5" fill="#8a93ad" text-anchor="middle"><text x="326.5" y="99.5">On</text><text x="406.5" y="160.5">Hold to talk</text></g>
+
     <!-- emote wheel -->
-    <circle cx="492" cy="86" r="62" fill="#1a2342" stroke="#2c3b66" stroke-width="1.5"/>
-    <circle cx="492" cy="86" r="32" fill="#0e1428" stroke="#dfe5f2" stroke-opacity=".7" stroke-width="1.5"/>
-    <g stroke="#2c3b66" stroke-width="1.5"><path d="M492 24v30M492 118v30M430 86h30M524 86h30M448 42l22 22M514 108l22 22M536 42l-22 22M470 108l-22 22"/></g>
-    <g font-size="8" font-weight="800" fill="#e6eaf5" text-anchor="middle"><text x="492" y="40">HELLO</text><text x="446" y="89">YES</text><text x="538" y="89">NO</text><text x="492" y="140">THANKS</text></g>
+    <circle cx="506" cy="109" r="57" fill="#1a2342" stroke="#26325a" stroke-width="1.5"/>
+    <g stroke="#26325a" stroke-width="1.5"><path d="M465.7 68.7 486.2 89.2M546.3 68.7 525.8 89.2M465.7 149.3 486.2 128.8M546.3 149.3 525.8 128.8"/></g>
+    <circle cx="506" cy="109" r="28" fill="#0e1428" stroke="#dfe5f2" stroke-opacity=".7" stroke-width="1.5"/>
+    <text x="506" y="111.5" font-size="6.5" font-weight="800" fill="#6b7391" text-anchor="middle">EMOTES</text>
+    <g font-size="8" font-weight="800" fill="#e6eaf5" text-anchor="middle">
+      <text x="506" y="72">HELLO</text><text x="506" y="152">THANKS</text><text x="465" y="112">YES</text><text x="547" y="112">NO</text>
+    </g>
   </svg>
 </svg>
