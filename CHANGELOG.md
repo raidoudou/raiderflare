@@ -2,6 +2,11 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## FlareSync 1.5.2 (2026-12-06)
+
+- The menu's buttons (Home to Raids) are bigger: the credit line moved to the bottom right corner of the page.
+- Picking a page no longer makes its button spill past the menu for a moment.
+
 ## FlareSync 1.5.1 (2026-12-06)
 
 - Needed items count the research perks whose Research Station task is in progress, as ARC Tracker's overlay does
