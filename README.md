@@ -32,6 +32,10 @@ Edge, installed in one tap from its **Store**.
 - The **emote wheel**, each emote with its icon and its in-game name (icons from
   [Teralix42/ArcRaidersAssets](https://github.com/Teralix42/ArcRaidersAssets)), and the photo camera controls
 - The Edge comes to the front by itself when a match starts
+- On the other pages of the Xeneon, the raid stays in an **Edge Island**: shield, health, voice and ammo, turning red
+  when you are downed; tap it to come back. With Raidtech Edge Hub 0.16.1 or later, the hub draws it with the other
+  Edges' islands (being downed goes first) and keeps it off buttons and text; set it up in the control panel's **Edge
+  Islands** card
 
 ## Between raids: map conditions
 
@@ -42,7 +46,8 @@ Edge, installed in one tap from its **Store**.
 - Every map with its current condition and a countdown ring, the next ones by hour
 - The destination card shows the game's picture of the map or of the condition on now; **See the map** opens the
   in-game map (drag, pinch, double tap to zoom)
-- Star a condition to make it a **favorite**: a reminder pops up on the Edge before it starts
+- Star a condition to make it a **favorite**: a reminder pops up in the Edge Island before it starts (swipe it away to
+  close it; it stays in the control panel's recent pop-ups)
 - A list view by hour, your region picked by itself
 - On each map's card, the **ARC met there**, all 24 of them (bosses and the Frigate's Hydras when their condition is
   on), toughest first: how they move, how tough they are, how many spawn there and whether a condition on now brings
@@ -128,7 +133,8 @@ kills, duration) and your **workshop** levels. Each block opens its page.
 
 - **Stash**: ArcTracker's slots and value, its categories, your items by value and your loadout
 - **Raids**: totals over your whole history (profit, value brought back, raids per map), a chart of the last 40, and
-  each raid's outcome, stats and loot. A pop-up shows in the Edge Island after each match
+  each raid's outcome, stats and loot. A pop-up shows in the Edge Island after each match, and in RaiderFlare's top
+  bar. It can show next to the raid HUD; turn on **Quiet while playing** in the Edge Islands card to keep it for later
 
 ### Setup
 
