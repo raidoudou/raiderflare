@@ -2,6 +2,17 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.12.0 and FlareSync 1.7.0 (2026-12-06)
+
+With Raidtech Edge Hub 0.16.1 or later, both use the Edge Islands drawn by the hub:
+
+- RaiderFlare: the raid HUD (shield, health, voice, ammo) and the map condition reminders show in an Edge Island,
+  placed away from buttons and text and ordered with the other Edges. Being downed becomes an alert that goes first;
+  a reminder can be swiped away and stays in the control panel's recent pop-ups.
+- FlareSync: sync pop-ups have their own Edge Island. They can now show next to the raid HUD; turn on **Quiet while
+  playing** in the island settings to keep them for later. RaiderFlare's top bar still shows them.
+- FlareSync 1.7.0 needs RaiderFlare 1.12.0.
+
 ## RaiderFlare 1.11.0 and FlareSync 1.6.0 (2026-12-06)
 
 The game's own pictures and data, from [Teralix42/ArcRaidersAssets](https://github.com/Teralix42/ArcRaidersAssets):
