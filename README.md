@@ -41,7 +41,10 @@ Edge, installed in one tap from its **Store**.
 - Every map with its current condition and a countdown ring, the next ones by hour
 - Star a condition to make it a **favorite**: a reminder pops up on the Edge before it starts
 - A list view by hour, your region picked by itself
-- Map conditions from Embark, MetaForge as a backup
+- On each map's card, the **ARC met there** (bosses when their condition is on), most dangerous first: kind, threat,
+  and, touched, the weak point and the XP it gives
+- Map conditions from Embark, MetaForge as a backup; ARC data from
+  [RaidTheory/arcraiders-data](https://github.com/RaidTheory/arcraiders-data) and [arctracker.io](https://arctracker.io)
 
 <p align="center">
   <img src="assets/raid-portrait.png" alt="Raid page in portrait" width="32%">
@@ -57,7 +60,10 @@ Landscape or portrait, with or without animations and the radar background (both
 third tab next to Raid and Map conditions:
 
 - **Needed items**: what your open quests, workshop upgrades, projects and the research you can start still need,
-  soonest first, with what you have and **where to find** each one (the ARC that drops it, the kinds of places, traders)
+  soonest first, with what you have, the stash slots and kilos what is left takes, what you can **craft** now, and
+  **where to find** each one (the ARC that drops it with its threat and weak point, the kinds of places, traders and
+  their limits, the station that crafts it)
+- **Upgrades**: the weapons you own that you can upgrade (I into II…), ready ones first, with the cost against your stash
 - **Quests** in progress and Research Station tasks, your **workshop** levels
 - **Projects** phase by phase: what each asks, what is handed in, what your stash holds, the rewards
 - **Research**: weapon perks, blueprints and outpost designs, what you can research now and what waits for a task
@@ -81,7 +87,8 @@ If **ARC Tracker's PC app** (with ARC Tracker Link) runs on the same PC, FlareSy
 read-only: your real level, the items you track in its overlay, the quests the game has in progress, the Research
 Station's states and the raid totals its overlay shows. Without it, FlareSync works from the API alone.
 
-> FlareSync is unofficial, **not affiliated with ArcTracker or Embark Studios**. Data: ArcTracker.
+> FlareSync is unofficial, **not affiliated with ArcTracker or Embark Studios**. Data: ArcTracker; ARC data from
+> [RaidTheory/arcraiders-data](https://github.com/RaidTheory/arcraiders-data) (MIT).
 
 ## Install
 

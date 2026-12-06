@@ -2,6 +2,18 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.8.0 and FlareSync 1.4.0 (2026-12-06)
+
+- RaiderFlare: the map card has an **ARC here** list beside **Coming up**: the ARC met on that map, most dangerous
+  first, with their kind and threat; touch one for its weak point and the XP it gives. Bosses show when their condition
+  is on (Matriarch, the Queen with Harvester). ARC data from RaidTheory's arcraiders-data (MIT), French names from the
+  game's item names.
+- FlareSync, Needed items: each card tells the stash slots and kilos what is left takes, and how many you can **craft**
+  now. **Where to find** adds the ARC's threat and weak point (and its maps when it roams one or two), the easiest ARC for
+  common ARC materials, crafting (or the station level it needs), and traders' daily limits and level.
+- FlareSync: a new **Upgrades** page: the weapons you own that you can upgrade, ready ones first, with the cost against
+  your stash and the items an upgrade asks first.
+
 ## FlareSync 1.3.0 (2026-12-06)
 
 - Uses ARC Tracker's PC app data on this PC (read-only) for what its API does not give: your real level, the items
