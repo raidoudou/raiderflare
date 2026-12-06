@@ -2,6 +2,10 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.9.1 (2026-12-06)
+
+- Not in a raid: the banner's arrow sits in the middle of its square and its nudge stays inside it.
+
 ## FlareSync 1.5.2 (2026-12-06)
 
 - The menu's buttons (Home to Raids) are bigger: the credit line moved to the bottom right corner of the page.
