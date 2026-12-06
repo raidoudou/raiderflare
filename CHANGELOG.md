@@ -2,6 +2,12 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.10.0 (2026-12-06)
+
+- The emote wheel shows each emote's icon and its in-game name, in English or French (icons and names from
+  [Teralix42/ArcRaidersAssets](https://github.com/Teralix42/ArcRaidersAssets)). An emote without an icon keeps its
+  name alone.
+
 ## FlareSync 1.5.3 (2026-12-06)
 
 - Home, Last raid: the map's name shows in full (the stats under it no longer squeeze it), and the stats sit in two
