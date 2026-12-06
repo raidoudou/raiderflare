@@ -2,6 +2,10 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## FlareSync 1.0.2 (2026-12-06)
+
+- Everything in the FlareSync tab is about 35% bigger: text, buttons, cards, item pictures and spacing.
+
 ## FlareSync 1.0.1 (2026-12-06)
 
 - A clear message with Try again when FlareSync does not run or answer on the PC; items to recycle valued by what they
