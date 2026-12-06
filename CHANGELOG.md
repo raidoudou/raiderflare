@@ -2,6 +2,15 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## FlareSync 1.3.0 (2026-12-06)
+
+- Uses ARC Tracker's PC app data on this PC (read-only) for what its API does not give: your real level, the items
+  you track in its overlay, the quests the game has in progress, the Research Station's states and the raid totals its
+  overlay shows.
+- Needed items: a **Tracked** filter; tracked items count in the items to find.
+- The tab updates when ARC Tracker's app saves new data, without asking ArcTracker's API again.
+- Without ARC Tracker's PC app, FlareSync works as before, from the API alone.
+
 ## FlareSync 1.2.0 (2026-12-06)
 
 - Numbers as ArcTracker's overlay counts them: the stash value and slots are ArcTracker's own; quests in progress count

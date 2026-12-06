@@ -77,6 +77,10 @@ FlareSync reads ArcTracker's official API with **your own keys**, which stay on 
 Your data is as fresh as ArcTracker's own sync (the tab shows when ArcTracker last synced). FlareSync refreshes every
 10 minutes and after each match, well under ArcTracker's rate limit.
 
+If **ARC Tracker's PC app** (with ARC Tracker Link) runs on the same PC, FlareSync also reads what it keeps there,
+read-only: your real level, the items you track in its overlay, the quests the game has in progress, the Research
+Station's states and the raid totals its overlay shows. Without it, FlareSync works from the API alone.
+
 > FlareSync is unofficial, **not affiliated with ArcTracker or Embark Studios**. Data: ArcTracker.
 
 ## Install
