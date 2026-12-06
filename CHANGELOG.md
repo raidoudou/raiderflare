@@ -2,6 +2,11 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## FlareSync 1.5.3 (2026-12-06)
+
+- Home, Last raid: the map's name shows in full (the stats under it no longer squeeze it), and the stats sit in two
+  columns so all of them fit.
+
 ## RaiderFlare 1.9.1 (2026-12-06)
 
 - Not in a raid: the banner's arrow sits in the middle of its square and its nudge stays inside it.
