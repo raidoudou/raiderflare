@@ -58,19 +58,73 @@ Landscape or portrait, with or without animations and the radar background (both
 ## Add-on: FlareSync
 
 **FlareSync** is a RaiderFlare add-on that shows your [ArcTracker](https://arctracker.io) account on the Xeneon, in a
-third tab next to Raid and Map conditions:
+third tab next to Raid and Map conditions. Your name and level stay in the top bar, with the time of ArcTracker's last
+sync.
 
-- **Needed items**: what your open quests, workshop upgrades, projects and the research you can start still need,
-  soonest first, with what you have, the stash slots and kilos what is left takes, what you can **craft** now, and
-  **where to find** each one (the ARC that drops it with how tough it is and its weak point, the kinds of places, traders and
-  their limits, the station that crafts it)
-- **Upgrades**: the weapons you own that you can upgrade (I into II…), ready ones first, with the cost against your stash
-- **Quests** in progress and Research Station tasks, your **workshop** levels
+<p align="center">
+  <img src="assets/flaresync-demo.gif" alt="FlareSync on the Xeneon Edge: the home page, needed items with Where to find, then quests, projects, research, upgrades, stash and raids" width="100%">
+</p>
+
+<p align="center"><sub>Demo with a made-up account. <a href="assets/flaresync-demo.mp4">Full-size video (2560 × 720)</a></sub></p>
+
+### Home
+
+<p align="center">
+  <img src="assets/flaresync-home.png" alt="FlareSync home: quests ready to hand in, quests in progress, items still to find, stash slots and value, the last raid and the workshop levels" width="100%">
+</p>
+
+Quests ready to hand in and in progress, what is still to find, your stash, the **last raid** (outcome, profit, XP,
+kills, duration) and your **workshop** levels. Each block opens its page.
+
+### Needed items, and where to find them
+
+<p align="center">
+  <img src="assets/flaresync-where.png" alt="Needed items with Where to find on: for each item, the ARC that drops it with its toughness and weak point, crafting, the kinds of places, and the room it takes" width="100%">
+</p>
+
+- What your open quests, workshop upgrades, projects and research still need, minus your stash and loadout, soonest
+  first. Filters by need (quests, workshop, projects, research, the items tracked in ARC Tracker's overlay), and the
+  items you already have in full
+- Research counts the weapon perks you can research now and those whose Research Station task is in progress, as ARC
+  Tracker's overlay does
+- Each card tells the **stash slots and kilos** what is left takes, and how many you can **craft** now
+- **Where to find**: the ARC that drops the item (how tough it is, its weak point, its maps when it roams only one or
+  two; the easiest ARC first for common ARC materials), crafting or the station level it needs, the kinds of places it
+  lies in, and the traders that sell it with their limits
+
+### Quests, projects and research
+
+<p align="center">
+  <img src="assets/flaresync-quests.png" alt="Quests in progress with their objectives and rewards" width="49%">
+  &nbsp;
+  <img src="assets/flaresync-projects.png" alt="A project phase by phase: what each phase asks and what your stash holds" width="49%">
+</p>
+
+- **Quests** in progress, step by step, and the Research Station's tasks apart
 - **Projects** phase by phase: what each asks, what is handed in, what your stash holds, the rewards
 - **Research**: weapon perks, blueprints and outpost designs, what you can research now and what waits for a task
+
+<p align="center">
+  <img src="assets/flaresync-research.png" alt="Research: weapon perks, blueprints and designs with their state and cost" width="49%">
+  &nbsp;
+  <img src="assets/flaresync-upgrades.png" alt="Upgrades: the weapons you own that you can upgrade, with the cost against your stash" width="49%">
+</p>
+
+- **Upgrades**: the weapons you own that you can upgrade (I into II…), ready ones first, with the cost against your stash
+
+### Stash and raids
+
+<p align="center">
+  <img src="assets/flaresync-stash.png" alt="Stash: slots and value, categories, items by value and the loadout" width="49%">
+  &nbsp;
+  <img src="assets/flaresync-raids.png" alt="Raids: totals, raids per map, a chart of the last 40 raids, recent raids and one raid's stats and loot" width="49%">
+</p>
+
 - **Stash**: ArcTracker's slots and value, its categories, your items by value and your loadout
-- Your **raids**: totals over your whole history (profit, value brought back, raids per map), a chart of the last ones,
-  and each raid's outcome, stats and loot, with a pop-up in the Edge Island after each match
+- **Raids**: totals over your whole history (profit, value brought back, raids per map), a chart of the last 40, and
+  each raid's outcome, stats and loot. A pop-up shows in the Edge Island after each match
+
+### Setup
 
 FlareSync reads ArcTracker's official API with **your own keys**, which stay on your PC (they never reach the Xeneon):
 
@@ -81,16 +135,15 @@ FlareSync reads ArcTracker's official API with **your own keys**, which stay on 
    Research page then cannot tell which blueprints you learned).
 3. In the FlareSync tab, tap **Enter my keys**: `keys.json` opens in Notepad on the PC. Paste both keys and save.
 
-Your data is as fresh as ArcTracker's own sync (the tab shows when ArcTracker last synced). FlareSync refreshes every
-10 minutes and after each match, well under ArcTracker's rate limit.
+Your data is as fresh as ArcTracker's own sync. FlareSync refreshes every 10 minutes and after each match, well under
+ArcTracker's rate limit.
 
 If **ARC Tracker's PC app** (with ARC Tracker Link) runs on the same PC, FlareSync also reads what it keeps there,
 read-only: your real level, the items you track in its overlay, the quests the game has in progress, the Research
 Station's states and the raid totals its overlay shows. Without it, FlareSync works from the API alone.
 
 > FlareSync is unofficial, **not affiliated with ArcTracker or Embark Studios**. Data: ArcTracker; ARC data from
-> [RaidTheory/arcraiders-data](https://github.com/RaidTheory/arcraiders-data) (MIT).
-
+> [arctracker.io](https://arctracker.io/arc) and [RaidTheory/arcraiders-data](https://github.com/RaidTheory/arcraiders-data) (MIT).
 ## Install
 
 1. Install **[Raidtech Edge Hub](https://github.com/raidoudou/raidtech-edge/releases/latest)** 0.12.4 or newer on your
