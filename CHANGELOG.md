@@ -2,6 +2,12 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## FlareSync 1.5.1 (2026-12-06)
+
+- Needed items count the research perks whose Research Station task is in progress, as ARC Tracker's overlay does
+  (they come after what you can research now). A perk whose task has not started still asks for nothing.
+- Your name and level in RaiderFlare's top bar are bigger, and the level shows on its yellow badge again.
+
 ## RaiderFlare 1.9.0 and FlareSync 1.5.0 (2026-12-06)
 
 - RaiderFlare: **ARC here** knows all 24 ARC (ARC Turbine, Vaporizer, Firefly, Bully, Skulker, Comet and Hydra are
