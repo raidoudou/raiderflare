@@ -40,13 +40,18 @@ Edge, installed in one tap from its **Store**.
 </p>
 
 - Every map with its current condition and a countdown ring, the next ones by hour
+- The destination card shows the game's picture of the map or of the condition on now; **See the map** opens the
+  in-game map (drag, pinch, double tap to zoom)
 - Star a condition to make it a **favorite**: a reminder pops up on the Edge before it starts
 - A list view by hour, your region picked by itself
 - On each map's card, the **ARC met there**, all 24 of them (bosses and the Frigate's Hydras when their condition is
   on), toughest first: how they move, how tough they are, how many spawn there and whether a condition on now brings
-  more; touched, the weak point, how far they spot you and the XP they give
+  more, each with the silhouette the game pings it with; touched, its photo, the weak point, its frame's health, how
+  far they spot you and the XP they give
 - Map conditions from Embark, MetaForge as a backup; ARC data from
-  [RaidTheory/arcraiders-data](https://github.com/RaidTheory/arcraiders-data) and [arctracker.io](https://arctracker.io)
+  [RaidTheory/arcraiders-data](https://github.com/RaidTheory/arcraiders-data) and [arctracker.io](https://arctracker.io);
+  the game's pictures, frame health and French names from
+  [Teralix42/ArcRaidersAssets](https://github.com/Teralix42/ArcRaidersAssets)
 
 <p align="center">
   <img src="assets/raid-portrait.png" alt="Raid page in portrait" width="32%">

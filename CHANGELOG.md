@@ -2,6 +2,19 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.11.0 and FlareSync 1.6.0 (2026-12-06)
+
+The game's own pictures and data, from [Teralix42/ArcRaidersAssets](https://github.com/Teralix42/ArcRaidersAssets):
+
+- ARC on each map: the silhouette the game shows when you ping them; opened, their codex photo and their frame's
+  health (from the game's balancing files).
+- Destination card: the game's illustration of the map, or of the condition on now. **See the map** opens the in-game
+  map, whole: drag to move, pinch or double tap to zoom.
+- The favorite reminder shows the condition's illustration behind its name.
+- French condition names are the game's own (Lush Blooms is « Saison des récoltes », Hidden Bunker « Bunker secret »,
+  Close Scrutiny « Observation accrue »…), with the newer conditions (Acid Rain, Heat Wave, Toxic Swamp…).
+- FlareSync: each quest shows its trader's portrait.
+
 ## RaiderFlare 1.10.0 (2026-12-06)
 
 - The emote wheel shows each emote's icon and its in-game name, in English or French (icons and names from
