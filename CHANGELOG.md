@@ -2,6 +2,15 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## FlareSync 1.1.0 (2026-12-06)
+
+- RaiderFlare's look: the sub-pages in a menu on the left like the map list (counts of items to find and quests ready
+  beside them), panels, section titles and tags of RaiderFlare, the last raid, the raid and the quest touched as cream
+  cards like the destination card.
+- No page scrolls any more: long lists turn pages sized to the screen (‹ › buttons or a swipe); quests open beside the
+  list; "Fully owned" is a filter; the sort is one button.
+- Text and numbers aligned: names on the left, counts and values in a column on the right.
+
 ## FlareSync 1.0.2 (2026-12-06)
 
 - Everything in the FlareSync tab is about 35% bigger: text, buttons, cards, item pictures and spacing.
