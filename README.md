@@ -29,7 +29,8 @@ Edge, installed in one tap from its **Store**.
 - **Shield** in four segments with damage trails, **health**, **stamina** and **carry load**, read live from the game
 - **Ammo** and reserve, with a low ammo alert
 - **Quick use** keys: flashlight, map, inventory, HUD, pings, party and proximity voice (tap to keep open, hold to talk)
-- The **emote wheel**, and the photo camera controls
+- The **emote wheel**, each emote with its icon and its in-game name (icons from
+  [Teralix42/ArcRaidersAssets](https://github.com/Teralix42/ArcRaidersAssets)), and the photo camera controls
 - The Edge comes to the front by itself when a match starts
 
 ## Between raids: map conditions
