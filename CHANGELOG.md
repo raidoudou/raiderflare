@@ -2,6 +2,12 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## FlareSync 1.0.1 (2026-12-06)
+
+- A clear message with Try again when FlareSync does not run or answer on the PC; items to recycle valued by what they
+  give; the stash value counts the overflow; "synced X ago" also moves after each match; pop-ups wait until they can be
+  seen; a slimmer pop-up in RaiderFlare's top bar. Raidtech Edge Hub 0.14.1 makes add-on installs safer.
+
 ## 1.7.0 (2026-12-06)
 
 - Add-ons: RaiderFlare shows the tabs of its add-ons next to Raid and Map conditions, and their pop-ups in the Edge
