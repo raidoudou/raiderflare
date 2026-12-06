@@ -2,6 +2,16 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.9.0 and FlareSync 1.5.0 (2026-12-06)
+
+- RaiderFlare: **ARC here** knows all 24 ARC (ARC Turbine, Vaporizer, Firefly, Bully, Skulker, Comet and Hydra are
+  new) on every map, Riven Tides and Pendola Pass included, with their official French names. Each row tells how the ARC
+  moves (flying, ground, stationary), how tough it is (fragile to heavy) and how many spawn there; it turns orange when a
+  condition on now brings more of them. Bosses come with their own conditions (the Queens on Riven Tides), Hydras with
+  ARC Frigate. Touched: the weak point, how far it spots you, and the XP. ARC data from arctracker.io/arc.
+- FlareSync: **Where to find** names the new ARC too (Skulker, Bully, ARC Turbine…), tells how tough the ARC is instead
+  of its old threat level, and lists the least tough ARC first for common ARC materials.
+
 ## RaiderFlare 1.8.0 and FlareSync 1.4.0 (2026-12-06)
 
 - RaiderFlare: the map card has an **ARC here** list beside **Coming up**: the ARC met on that map, most dangerous

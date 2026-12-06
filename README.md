@@ -41,8 +41,9 @@ Edge, installed in one tap from its **Store**.
 - Every map with its current condition and a countdown ring, the next ones by hour
 - Star a condition to make it a **favorite**: a reminder pops up on the Edge before it starts
 - A list view by hour, your region picked by itself
-- On each map's card, the **ARC met there** (bosses when their condition is on), most dangerous first: kind, threat,
-  and, touched, the weak point and the XP it gives
+- On each map's card, the **ARC met there**, all 24 of them (bosses and the Frigate's Hydras when their condition is
+  on), toughest first: how they move, how tough they are, how many spawn there and whether a condition on now brings
+  more; touched, the weak point, how far they spot you and the XP they give
 - Map conditions from Embark, MetaForge as a backup; ARC data from
   [RaidTheory/arcraiders-data](https://github.com/RaidTheory/arcraiders-data) and [arctracker.io](https://arctracker.io)
 
@@ -61,7 +62,7 @@ third tab next to Raid and Map conditions:
 
 - **Needed items**: what your open quests, workshop upgrades, projects and the research you can start still need,
   soonest first, with what you have, the stash slots and kilos what is left takes, what you can **craft** now, and
-  **where to find** each one (the ARC that drops it with its threat and weak point, the kinds of places, traders and
+  **where to find** each one (the ARC that drops it with how tough it is and its weak point, the kinds of places, traders and
   their limits, the station that crafts it)
 - **Upgrades**: the weapons you own that you can upgrade (I into II…), ready ones first, with the cost against your stash
 - **Quests** in progress and Research Station tasks, your **workshop** levels
