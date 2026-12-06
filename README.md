@@ -56,17 +56,22 @@ Landscape or portrait, with or without animations and the radar background (both
 **FlareSync** is a RaiderFlare add-on that shows your [ArcTracker](https://arctracker.io) account on the Xeneon, in a
 third tab next to Raid and Map conditions:
 
-- **Needed items**: what your open quests, workshop upgrades and projects still need, soonest first, with what you have
-- **Sell or recycle**: a keep / sell / recycle verdict for every item in your stash, with the reason to keep it
-- **Quests** in progress, your **workshop** levels and **projects**
-- Your last **raids**: map, outcome, time, profit and loot, with a pop-up in the Edge Island after each match
+- **Needed items**: what your open quests, workshop upgrades, projects and the research you can start still need,
+  soonest first, with what you have and **where to find** each one (the ARC that drops it, the kinds of places, traders)
+- **Quests** in progress and Research Station tasks, your **workshop** levels
+- **Projects** phase by phase: what each asks, what is handed in, what your stash holds, the rewards
+- **Research**: weapon perks, blueprints and outpost designs, what you can research now and what waits for a task
+- **Stash**: ArcTracker's slots and value, its categories, your items by value and your loadout
+- Your **raids**: totals over your whole history (profit, value brought back, raids per map), a chart of the last ones,
+  and each raid's outcome, stats and loot, with a pop-up in the Edge Island after each match
 
 FlareSync reads ArcTracker's official API with **your own keys**, which stay on your PC (they never reach the Xeneon):
 
 1. On arctracker.io, open the **Developer Dashboard** and register an app (any name, e.g. "My FlareSync"). Copy its
    app key (`arc_k1_…`).
 2. In **Settings → Developer access**, create a personal key (`arc_u1_…`) with the read scopes `profile`, `stash`,
-   `loadout`, `quests`, `hideout`, `projects` and `rounds`.
+   `loadout`, `quests`, `hideout`, `projects`, `rounds` and `blueprints` (a key without `blueprints` still works; the
+   Research page then cannot tell which blueprints you learned).
 3. In the FlareSync tab, tap **Enter my keys**: `keys.json` opens in Notepad on the PC. Paste both keys and save.
 
 Your data is as fresh as ArcTracker's own sync (the tab shows when ArcTracker last synced). FlareSync refreshes every

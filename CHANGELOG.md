@@ -2,6 +2,20 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## FlareSync 1.2.0 (2026-12-06)
+
+- Numbers as ArcTracker's overlay counts them: the stash value and slots are ArcTracker's own; quests in progress count
+  only the open ones, Research Station tasks apart; items to find count open quests and the weapon perks you can
+  research now; raid totals cover your whole history (older raids are read a few pages per refresh), XP from the score.
+- The level is no longer shown when ArcTracker does not know it (its API answers 1).
+- New pages: **Projects** (phase by phase, handed in and in the stash, rewards), **Research** (perks, blueprints,
+  designs; available, needs a task, researched) and **Stash** (categories, items by value, loadout), which replaces
+  "Sell or recycle".
+- Needed items: a Research filter and **Where to find** (the ARC that drops it, kinds of places, traders).
+- Quests: a Research tasks filter. Raids: value brought back and its average, a chart of the last 40 raids, Pendola
+  Pass and Riven Tides named.
+- The personal key may have the new `blueprints:read` scope (optional).
+
 ## FlareSync 1.1.0 (2026-12-06)
 
 - RaiderFlare's look: the sub-pages in a menu on the left like the map list (counts of items to find and quests ready
