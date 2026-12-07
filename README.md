@@ -15,7 +15,7 @@ Edge, installed in one tap from its **Store**.
 > ARC Raiders and its names, icons and map conditions belong to Embark Studios.
 
 <p align="center">
-  <img src="assets/raiderflare-demo.gif" alt="RaiderFlare on the Xeneon Edge: shots, damage on the shield and health, the flashlight, a reload, an emote, the map conditions, then the island on the home screen" width="100%">
+  <img src="assets/raiderflare-demo.gif" alt="RaiderFlare on the Xeneon Edge: shots, damage on the shield and health, the flashlight, a reload, an emote, the map conditions with where ARC is and See the map, then the island on the home screen" width="100%">
 </p>
 
 <p align="center"><sub>Demo with a simulated raid. <a href="assets/raiderflare-demo.mp4">Full-size video (2560 × 720)</a></sub></p>
