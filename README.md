@@ -34,8 +34,8 @@ Edge, installed in one tap from its **Store**.
 - The Edge comes to the front by itself when a match starts
 - On the other pages of the Xeneon, the raid stays in an **Edge Island**: shield, health, voice and ammo, turning red
   when you are downed; tap it to come back. With Raidtech Edge Hub 0.16.1 or later, the hub draws it with the other
-  Edges' islands (being downed goes first) and keeps it off buttons and text; set it up in the control panel's **Edge
-  Islands** card
+  Edges' islands (being downed goes first) and keeps it off buttons and text; next to other islands it goes compact
+  (shield and health as two rings, then your magazine). Set it up in the control panel's **Edge Islands** card
 
 ## Between raids: map conditions
 
@@ -150,15 +150,16 @@ FlareSync reads ArcTracker's official API with **your own keys**, which stay on 
 Your data is as fresh as ArcTracker's own sync. FlareSync refreshes every 10 minutes and after each match, well under
 ArcTracker's rate limit.
 
-If **ARC Tracker's PC app** (with ARC Tracker Link) runs on the same PC, FlareSync also reads what it keeps there,
+If **ARC Tracker**, ArcTracker's PC app (with ARC Tracker Link), runs on the same PC, FlareSync also reads what it keeps there,
 read-only: your real level, the items you track in its overlay, the quests the game has in progress, the Research
 Station's states and the raid totals its overlay shows. Without it, FlareSync works from the API alone.
 
 > FlareSync is unofficial, **not affiliated with ArcTracker or Embark Studios**. Data: ArcTracker; ARC data from
 > [arctracker.io](https://arctracker.io/arc) and [RaidTheory/arcraiders-data](https://github.com/RaidTheory/arcraiders-data) (MIT).
+
 ## Install
 
-1. Install **[Raidtech Edge Hub](https://github.com/raidoudou/raidtech-edge/releases/latest)** 0.12.4 or newer on your
+1. Install **[Raidtech Edge Hub](https://github.com/raidoudou/raidtech-edge/releases/latest)** 0.14.0 or newer on your
    PC (Windows 10 or 11, no iCUE needed).
 2. On the Xeneon, open the **Store**, pick **RaiderFlare**, tap **Install**.
 3. Start ARC Raiders: the raid page fills in by itself. Map conditions work even when the game is closed.

@@ -2,6 +2,23 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.13.1 and FlareSync 1.8.1 (2026-12-06)
+
+- RaiderFlare: with Raidtech Edge Hub 0.16.14 or later, FlareSync's sync pop-ups show in the hub's Edge Island while
+  RaiderFlare is open too (on every tab), instead of the small pill in the top bar.
+- FlareSync: after a raid, it looks for it on ArcTracker 15 and 30 seconds after the end (then at 1, 2, 3 and 5
+  minutes as before), so the new raid, stash and quests usually show within half a minute. The hub's log says when a
+  match ended and when the new raid was found.
+
+## RaiderFlare 1.13.0 and FlareSync 1.8.0 (2026-12-06)
+
+Next to other islands (Raidtech Edge Hub 0.16.5 or later), both islands go compact:
+
+- RaiderFlare: in a raid, shield and health as two rings around your health, then your magazine; downed, a red ring
+  around a "!"; a condition reminder, its icon in a ring that empties until it starts, and the countdown.
+- FlareSync: the pop-up's glyph alone, in a ring that empties over the pop-up's time. The text stays in the control
+  panel's recent list.
+
 ## RaiderFlare 1.12.0 and FlareSync 1.7.0 (2026-12-06)
 
 With Raidtech Edge Hub 0.16.1 or later, both use the Edge Islands drawn by the hub:
