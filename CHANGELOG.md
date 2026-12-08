@@ -2,6 +2,11 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.13.2 and FlareSync 1.8.1 (2026-12-08)
+
+- RaiderFlare: in the Edge Island's dots and recent pop-ups, a reminder's condition icon is no longer cut: the new
+  Ceasefire icon, wider than the others, lost both its sides, and the others touched the edge of the circle.
+
 ## RaiderFlare 1.13.1 and FlareSync 1.8.1 (2026-12-06)
 
 - RaiderFlare: with Raidtech Edge Hub 0.16.14 or later, FlareSync's sync pop-ups show in the hub's Edge Island while
